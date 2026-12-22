@@ -1,0 +1,31 @@
+# Ignore build outputs
+bin/
+obj/
+out/
+publish/
+
+# Visual Studio / VS Code / Rider
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+*.DotSettings.user
+
+# ASF & Steam sensitive files (never commit!)
+config/
+logs/
+log.txt
+*.maFile
+*.db
+*.fgldict
+*.crash
+*.cache
+ASF.json
+AutoDiscoveryQueue.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

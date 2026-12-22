@@ -1,0 +1,7 @@
+{
+  "Enabled": true,
+  "QueuesPerLaunch": 3,
+  "DelayMinSeconds": 5,
+  "DelayMaxSeconds": 15,
+  "AppDelayMilliseconds": 250
+}
